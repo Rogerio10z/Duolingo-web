@@ -1,17 +1,18 @@
 const exercises = [
   {
-    english: "I eat an apple",
-    spanish: "Yo como una manzana",
-    list: ["manazana", "comes", "Yo", "una", "como", "naranja"],
+    english: "I eat apple",
+    portuguese: "Eu como maçã",
+    list: ["eat", "I", "let", "one", "apple", "orange"],
   },
   {
     english: "This is my wife",
-    spanish: "Este es mi esposa",
-    list: ["Este", "esta", "esposa", "es", "mi", "hermana"],
+    portuguese: "Esta é minha esposa",
+    list: ["This", "is", "wife", "my", "sister", "that"],
   },
   {
     english: "My favorite sport is hockey",
-    spanish: "Mi deporte favorito es hockey",
-    list: ["deporte", "favorito", "hockey", "Mi", "es", "Tu"],
+    portuguese: "Meu esporte favorito é hóquei",
+    list: ["My", "favorite", "sport", "is", "hockey", "your"],
   },
 ];
+    
